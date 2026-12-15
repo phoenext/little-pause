@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" aria-label="A peaceful cream-and-sage room overlooking misty hills, with a drowsy curled-up tabby and five favorite toys">
+<defs>
+  <linearGradient id="wall" x1="0" y1="0" x2=".65" y2="1"><stop stop-color="#faf5eb"/><stop offset=".6" stop-color="#f1eadd"/><stop offset="1" stop-color="#e5e1d2"/></linearGradient>
+  <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9c9b1"/><stop offset="1" stop-color="#e8d8be"/></linearGradient>
+  <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c8d9d4"/><stop offset=".65" stop-color="#e5e9da"/><stop offset="1" stop-color="#f1e9d5"/></linearGradient>
+  <linearGradient id="water" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#bfcec7"/><stop offset="1" stop-color="#dee2ce"/></linearGradient>
+  <linearGradient id="curtain" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#faf7ee" stop-opacity=".95"/><stop offset=".38" stop-color="#eeede2" stop-opacity=".82"/><stop offset=".66" stop-color="#fffaf0" stop-opacity=".92"/><stop offset="1" stop-color="#dce2d5" stop-opacity=".8"/></linearGradient>
+  <linearGradient id="chair" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#b6c2ac"/><stop offset="1" stop-color="#96a891"/></linearGradient>
+  <radialGradient id="fur" cx=".37" cy=".22" r=".87"><stop stop-color="#ebcfaa"/><stop offset=".65" stop-color="#d9b48d"/><stop offset="1" stop-color="#c69e78"/></radialGradient>
+  <radialGradient id="cheek"><stop stop-color="#d8a597" stop-opacity=".4"/><stop offset="1" stop-color="#d8a597" stop-opacity="0"/></radialGradient>
+  <radialGradient id="sun"><stop stop-color="#fff9e1" stop-opacity=".75"/><stop offset="1" stop-color="#fff9e1" stop-opacity="0"/></radialGradient>
+  <radialGradient id="hearth-light"><stop stop-color="#efc692" stop-opacity=".6"/><stop offset="1" stop-color="#efc692" stop-opacity="0"/></radialGradient>
+  <linearGradient id="rug" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e7d5bc"/><stop offset="1" stop-color="#dcc5ab"/></linearGradient>
+  <pattern id="linen" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 2h8M2 0v8" stroke="#9ea68d" stroke-width=".5" opacity=".13"/></pattern>
+  <pattern id="floral" width="91" height="87" patternUnits="userSpaceOnUse"><path d="M46 72q-2-27 5-44m-5 28q-14-1-17-12 11-2 17 12m2-12q13-2 17-13-12-1-17 13" fill="#7f967c" stroke="#7f967c" stroke-width="1" opacity=".42"/><g fill="#e0e4ce" opacity=".7"><ellipse cx="46" cy="27" rx="5" ry="8" transform="rotate(-32 46 27)"/><ellipse cx="56" cy="27" rx="5" ry="8" transform="rotate(32 56 27)"/><ellipse cx="51" cy="33" rx="7" ry="5"/></g><circle cx="51" cy="29" r="2.5" fill="#b9ba95" opacity=".65"/></pattern>
+  <pattern id="quilt" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(5)"><rect width="60" height="60" fill="#e5d9c5"/><path d="M0 0h30v30H0Zm30 30h30v30H30Z" fill="#bfccbc"/><path d="m30 0 30 30H30ZM0 30l30 30H0Z" fill="#d8bfb2"/><path d="M0 0h60v60H0ZM30 0v60M0 30h60" fill="none" stroke="#f4ecdc" stroke-width="1" stroke-dasharray="2 4"/></pattern>
+  <filter id="soft-shadow" x="-.5" y="-1" width="2" height="3"><feGaussianBlur stdDeviation="10"/></filter>
+  <filter id="mist" x="-.2" y="-.3" width="1.4" height="1.6"><feGaussianBlur stdDeviation="5"/></filter>
+  <clipPath id="window-clip"><path d="M866 565V281a179 179 0 0 1 358 0v284Z"/></clipPath>
+  <g id="leaf"><path d="M0 0Q-24-25-10-48 12-33 0 0Z" fill="#91a58a"/><path d="M0 0-8-38" stroke="#7e9678" fill="none" stroke-width="1"/></g>
+</defs>
+<!-- Quiet plaster: no patterned wallpaper behind the words. -->
+<rect x="-1000" y="-1800" width="3600" height="3200" fill="url(#wall)"/>
+<ellipse cx="1040" cy="380" rx="615" ry="570" fill="url(#sun)" pointer-events="none"/>
+<path d="M-1000 650H2600V1500H-1000Z" fill="url(#floor)"/>
+<path d="M-1000 646H2600v12H-1000Z" fill="#d5ccb8"/><path d="M-1000 646H2600" stroke="#f4ecdd" stroke-width="3"/>
+<!-- Fewer, lighter boards and softly diffused window light. -->
+<g fill="none" stroke="#b9a98e" opacity=".23" stroke-width="1.5"><path d="M-1000 720H2600M-1000 812H2600M-1000 931H2600M-1000 1070H2600"/><path d="m350 660-225 540m500-540-72 540m355-540 58 540m218-540 256 540"/><path d="M0 813v118m457-211v92m450 119v139m377-350v92"/></g>
+<path d="m873 576 344 0 195 322-603-74Z" fill="#fff7df" opacity=".24" pointer-events="none"/>
+<ellipse cx="1074" cy="780" rx="408" ry="190" fill="url(#sun)" opacity=".42" pointer-events="none"/>
+<!-- A low, rounded shelf; a few well-loved books instead of a wall of detail. -->
+<g stroke="#b5ad96" stroke-width="1.6" stroke-linejoin="round">
+  <rect x="39" y="584" width="383" height="164" rx="14" fill="#c8bba2"/>
+  <rect x="54" y="603" width="353" height="125" rx="7" fill="#b4af98"/>
+  <path d="M51 588h358" stroke="#e4d8c2" stroke-width="6" stroke-linecap="round"/>
+  <g stroke="none"><rect x="72" y="628" width="25" height="96" rx="3" fill="#d7c4b4"/><rect x="101" y="618" width="18" height="106" rx="3" fill="#b5c1ae"/><rect x="124" y="635" width="31" height="89" rx="3" fill="#e4d7bf"/><path d="m161 628 22-5 23 94-24 5Z" fill="#c1a99a"/><rect x="234" y="705" width="102" height="17" rx="3" fill="#e4d8c1"/><rect x="242" y="690" width="92" height="13" rx="3" fill="#a4b4a0"/><rect x="246" y="678" width="82" height="10" rx="2" fill="#d6c2b0"/><rect x="353" y="643" width="35" height="80" rx="3" fill="#c8c8b3"/></g>
+  <path d="M80 649h9m19-13h5m18 17h15m216 11h16" stroke="#f1e6d0" stroke-width="2"/>
+  <path d="m62 748-3 22m338-22 3 22" stroke="#ae9e83" stroke-width="9" stroke-linecap="round"/>
+</g>
+<!-- Handmade ceramic vase and a single leafy stem. -->
+<g fill="none" stroke="#91a084" stroke-width="1.8" stroke-linecap="round"><path d="M115 580q-9-52 1-99m0 46q-26-12-26-33m24 21q20-21 27-39"/><use href="#leaf" transform="translate(115 520) scale(.7)"/><use href="#leaf" transform="translate(112 534) rotate(-55) scale(.7)"/><use href="#leaf" transform="translate(122 507) rotate(52) scale(.62)"/><path d="M92 556q-9 28 7 29h34q15-6 3-29l-8-14h-25Z" fill="#ded5c0" stroke="#beb59d"/><path d="M99 559q16 7 34 0" stroke="#eee6d4"/>
+<path d="M297 586v-32q16-9 32 0v32Z" fill="#d6c1ae" stroke="#bca994"/><path d="M329 559q19-1 12 13-5 7-12 4" stroke="#bca994"/><path d="M309 543q-5-8 2-15" stroke="#bdb8a4" opacity=".6"/></g>
+<!-- One small landscape in a pale, rounded frame. -->
+<g transform="rotate(-2 645 290)"><rect x="592" y="223" width="110" height="128" rx="7" fill="#d5c7ae"/><rect x="600" y="231" width="94" height="112" rx="3" fill="#faf4e7"/><path d="M610 252h74v79h-74Z" fill="#d9e2d4"/><circle cx="660" cy="271" r="13" fill="#eee1bb"/><path d="M610 308q27-29 47-5 14-17 27-8v36h-74Z" fill="#aabca5"/></g>
+<!-- Rounded limestone hearth, with a quiet ember rather than sharp flames. -->
+<g stroke="#c7bfaa" stroke-width="1.5"><path d="M514 650V487q0-18 18-18h222q18 0 18 18v163Z" fill="#e5decd"/><rect x="503" y="457" width="280" height="21" rx="7" fill="#eee6d6"/><path d="M550 650v-92q0-60 94-60t94 60v92Z" fill="#a5a58e" stroke="none"/><path d="M565 650v-91q0-46 79-46t79 46v91Z" fill="#787f6b" stroke="none"/><path d="m594 630 94-10m-89-4 88 19" stroke="#a38f71" stroke-width="12" stroke-linecap="round"/>
+<g id="flames" fill="#e7c49a" stroke="none" opacity=".3"><path d="M614 628q-13-17 1-36 2 13 11 17 10-15 12-27 22 25 8 46Z"/><path d="M652 631q-8-16 9-31 3 13 9 15 8-5 10-17 14 21 5 34Z"/></g>
+<path d="M567 456v-34h26v34" fill="#d2cbb5"/><path d="M570 423h20v-9h-20" fill="#f6edda"/><path d="M700 455q-12-29 7-32 20 1 13 32Z" fill="#c0cbb8"/></g>
+<ellipse id="hearth-glow" cx="645" cy="620" rx="210" ry="170" fill="url(#hearth-light)" opacity="0" pointer-events="none"/>
+<!-- A wide arch opens onto layered mist, still water, and a small distant sun. -->
+<path d="M844 579V281a201 201 0 0 1 402 0v298Z" fill="#e4ddca"/>
+<path d="M856 570V281a189 189 0 0 1 378 0v289Z" fill="#c8c8b1"/>
+<g clip-path="url(#window-clip)">
+  <rect x="860" y="95" width="374" height="482" fill="url(#sky)"/>
+  <circle cx="1127" cy="221" r="38" fill="#f8efcf" opacity=".85"/>
+  <g fill="#f5f5e9" opacity=".65" filter="url(#mist)"><ellipse cx="972" cy="221" rx="88" ry="15"/><ellipse cx="1154" cy="286" rx="111" ry="15"/></g>
+  <path d="M850 392q62-48 108-54 43 0 85 38 44-82 98-71 52 6 100 63v207H850Z" fill="#b6c8bb"/>
+  <path d="M850 425q67-58 126-35 59 24 98 4 94-57 175 0v184H850Z" fill="#9eb8a8"/>
+  <path d="M850 453q66-31 121-5 57 25 117-9 85-38 159 12v125H850Z" fill="#a9bda7"/>
+  <path d="M850 484q111-25 197-5 93 18 196-3v108H850Z" fill="url(#water)"/>
+  <g stroke="#edf0de" fill="none" opacity=".6" stroke-linecap="round"><path d="M942 500h89m32 15h90m-203 18h65m31 16h117m-251-31h29m158-21h28" stroke-width="2"/></g>
+  <path d="M1167 483q31-40 78-37v134h-105Z" fill="#b7c3a7"/>
+  <path d="M877 145q47 124 27 422h39q30-290-9-444Z" fill="#fffcec" opacity=".12"/>
+  <g id="window-rain" stroke="#f5f8ed" stroke-width="1.7" opacity="0" stroke-linecap="round"><path d="m910 221-7 61m57-95-9 85m55-31-9 68m61-125-8 77m63-43-12 83m61-32-10 88m39-10-7 73m-266-12-10 83m60-90-11 76m61-66-11 98m57-81-9 65m52-26-11 79m52-18-8 61"/></g>
+  <rect id="lightning" x="860" y="95" width="374" height="482" fill="#fffdf0" opacity="0"/>
+</g>
+<g fill="none" stroke="#d5d0bb" stroke-width="9" stroke-linecap="round"><path d="M1045 102v467M867 359h357"/></g>
+<path d="M1049 112v450M875 363h340" stroke="#f3ecda" stroke-width="2" fill="none"/>
+<rect x="837" y="568" width="416" height="15" rx="6" fill="#ddd4bd"/><path d="M847 570h397" stroke="#f6efdc" stroke-width="2"/>
+<!-- Loose translucent linen curtains, without busy folds. -->
+<path d="M826 110q-8 145-2 273 4 94-24 182 24 19 55 7 21-102 15-189-9-149 10-273Z" fill="url(#curtain)"/>
+<path d="M1221 110q25 149 17 276-4 89 22 184 24 10 43-2-26-111-24-187 6-142-14-271Z" fill="url(#curtain)"/>
+<g fill="none" stroke="#d6d9c9" stroke-width="1.2" opacity=".7"><path d="M843 125q-13 168-3 271l-20 158m29-408q-7 158 4 247l-16 157m405-417q15 133 9 228l22 155m-13-408q16 141 11 247l17 158"/></g>
+<path d="M809 106h473" stroke="#afaF97" stroke-width="4" stroke-linecap="round"/>
+<!-- Two small plants, softly glazed pots. -->
+<g fill="none" stroke="#8fa082" stroke-width="1.5"><path d="M921 550q-9-36 0-73m0 40q-17-9-24-27m27 16q17-15 19-32"/><use href="#leaf" transform="translate(921 500) scale(.6)"/><use href="#leaf" transform="translate(919 516) rotate(-53) scale(.54)"/><use href="#leaf" transform="translate(927 514) rotate(50) scale(.6)"/><path d="m898 539 6 33h36l7-33Z" fill="#d4bba6" stroke="#c2aa92"/><ellipse cx="922" cy="539" rx="25" ry="4" fill="#c7b197" stroke="none"/>
+<path d="M1172 552q-8-24 0-51m-1 30q-16-12-18-26m19 15q13-14 17-28"/><use href="#leaf" transform="translate(1173 519) scale(.5)"/><use href="#leaf" transform="translate(1168 535) rotate(-58) scale(.5)"/><use href="#leaf" transform="translate(1178 532) rotate(58) scale(.55)"/><path d="m1150 546 5 25h35l5-25Z" fill="#d5dcc7" stroke="#bbc6ae"/></g>
+<!-- A single comfortable armchair, rounded edges and a quieter floral print. -->
+<g stroke="#8f9f87" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m1315 728-7 39m190-39 9 39" stroke="#b2a68c" stroke-width="11"/>
+  <path d="M1287 639q-15-81-4-137 4-52 54-57l122-5q62 1 66 54l-1 142Z" fill="url(#chair)"/>
+  <path d="M1303 624q-7-76 3-121 6-40 42-41l107-3q44 0 48 40l-2 125Z" fill="url(#floral)"/>
+  <path d="M1280 611q-34-1-33 32l11 66q1 34 38 34h201q34 0 37-33l11-70q0-32-28-30-26 2-27 46l-184 1q-3-44-26-46Z" fill="url(#chair)"/>
+  <path d="M1306 649q88-13 181-3l4 45q-87 17-184 3Z" fill="#c4ceba"/>
+  <path d="M1311 704q86 8 177-4M1262 637q16-5 22 22m220-3q7-24 25-21" fill="none" stroke="#d1d8c3"/>
+  <path d="m1417 458 81 5-13 104 15 119q-42 10-86-2l-9-116Z" fill="url(#quilt)" stroke="#c3c5ae" stroke-width="1.2"/>
+  <path d="m1417 684 1 10m9-9 1 10m9-9 1 10m9-9 1 10m9-9 1 10m9-10 1 10m9-11 1 10m9-11 1 10" stroke="#eee4ce" stroke-width="2"/>
+  <path d="m1323 550 7-53q3-8 12-6l47 7q7 2 5 10l-5 48q-1 8-9 7l-48-4q-9-1-9-9Z" fill="#e4dcc6" stroke="#d1c7ae"/>
+  <path d="m1335 505 45 5-5 40-43-4Z" fill="none" stroke="#f1e9d6" stroke-width="1"/>
+</g>
+<!-- A dim linen lamp, a few trailing leaves: plenty of breathing room. -->
+<g fill="none" stroke="#b6b69d" stroke-width="2"><path d="M1563 643V365m-26 278h53" stroke-linecap="round"/><path d="m1523 363 20-73q19-8 38 0l19 73q-40 10-77 0Z" fill="#f0e9d6" stroke="#d6cfb7"/><path d="M1549 302v51m19-53 5 53" stroke="#e2dbc7" stroke-width="1"/></g>
+<g fill="none" stroke="#a7b59a" stroke-width="1.6"><path d="M1333 0q-20 53 0 89 16 38-13 76m15-77q38-4 37 30"/></g>
+<g fill="#b1c0a4"><path d="M1328 44q-27-13-19-34 24 3 19 34Zm5 26q24-23 32-6-8 19-32 6Zm6 26q-30 0-24-19 20-11 24 19Zm-8 35q22-17 28 0-8 17-28 0Zm-7 24q-26-3-22-20 21-5 22 20Zm42-46q25-16 29 2-10 13-29-2Z"/></g>
+<!-- A cloud-soft woven rug, no busy geometric pattern. -->
+<ellipse cx="1052" cy="838" rx="315" ry="98" fill="#9d947a" opacity=".11" filter="url(#soft-shadow)"/>
+<ellipse cx="1052" cy="828" rx="310" ry="101" fill="url(#rug)"/>
+<g fill="none" stroke-linecap="round"><ellipse cx="1052" cy="828" rx="298" ry="91" stroke="#eee0cb" stroke-width="2"/><ellipse cx="1052" cy="828" rx="286" ry="83" stroke="#c5b49a" stroke-width="1" opacity=".4"/><ellipse cx="1052" cy="828" rx="269" ry="74" stroke="#eedec7" stroke-width="1" opacity=".6"/></g>
+<ellipse cx="1052" cy="828" rx="285" ry="82" fill="url(#linen)" opacity=".7"/>
+<!-- Five familiar toys keep their shared scene coordinates and accessible targets. -->
+<g id="toy-box" class="hotspot" role="button" tabindex="0" aria-label="Play with the cardboard box" data-toy="box">
+<ellipse cx="899" cy="788" rx="70" ry="12" fill="#a69a81" opacity=".1"/>
+<g id="box-shape" stroke="#b59d7c" stroke-width="1.7" stroke-linejoin="round"><path d="m843 710 70-13 60 25-66 22Z" fill="#bda486"/><path d="m843 710 64 24v70l-64-26Z" fill="#ddc5a3"/><path d="m907 734 66-12v65l-66 17Z" fill="#cfb58f"/><path d="m843 710 26-30 61 25-23 29Z" fill="#e5d0af"/><path d="m908 734 65-12 22 22-64 17Z" fill="#dfc7a2"/><path d="m843 711-24 24 61 25 27-26Z" fill="#ead5b3"/><path d="m865 751 20 8v17l-20-8Z" fill="#d5ba95" stroke="none"/><path d="m936 775 15-4m-15 10 15-4" stroke="#baa17e"/></g><circle cx="902" cy="748" r="70" fill="transparent"/>
+</g>
+<g id="toy-bag" class="hotspot" role="button" tabindex="0" aria-label="Rustle the paper bag" data-toy="bag">
+<g id="bag-shape" stroke="#bab49a" stroke-width="1.6" stroke-linejoin="round"><path d="m1219 760 4-78 60 5 9 81-35 14Z" fill="#e1ddc6"/><path d="m1223 682 10-15 44 3 6 17-31 11Z" fill="#ebe5d0"/><path d="m1233 667 4 20 15 11 25-28-15 17Z" fill="#c4c1a8"/><path d="m1252 698 5 84 35-14-9-81Z" fill="#d5d2ba"/><path d="m1264 745 6 23 13-4m-58-20 21 14" fill="none" opacity=".35"/><path d="M1235 684q-4-30 12-29 16 0 15 32" fill="none" stroke-width="2"/></g><circle cx="1251" cy="725" r="54" fill="transparent"/>
+</g>
+<!-- The new tabby: round cheeks, tiny relaxed ears, closed crescent eyes,
+     a tucked loaf body and a tail curled around a soft cream belly. -->
+<ellipse id="cat-shadow" cx="1064" cy="812" rx="112" ry="21" fill="#a18e73" opacity=".13" filter="url(#soft-shadow)"/>
+<g id="cat" class="hotspot" role="button" tabindex="0" aria-label="Pet the sleepy tabby cat" data-action="cat">
+<g id="cat-body" stroke="#b39171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M998 790q-32-29-18-61 8-34 51-42 56-12 97 24 33 30 23 66-10 41-76 41-50 0-77-28Z" fill="url(#fur)"/>
+  <path d="M1051 736q16-15 36-5 30 16 25 52-2 24-36 23-37-4-42-26-5-27 17-44Z" fill="#f1e0c4" stroke="none"/>
+  <g fill="none" stroke="#c39b76" stroke-width="7" opacity=".66"><path d="M1089 706q-8 13-4 25m23-13q-6 13-3 25m21-10q-6 13-3 25"/></g>
+  <path id="cat-tail" d="M1134 749q43 3 45 26 1 34-48 40-45 5-72-5-10-5-7-14 3-9 15-5 35 9 62 1 19-7 13-16-4-6-16-8" fill="#d2ad86" stroke-width="2"/>
+  <path d="m1157 765-13 12m20 2-17 5m-7 14-5 14m-20-10 2 14" fill="none" stroke="#bd946f" stroke-width="6" opacity=".75"/>
+  <path d="M1036 786q-12-7-24 1-12 9-4 18 15 9 35 2m26-15q-7-5-17 0-10 6-5 14 14 11 31 1" fill="#ebd3af"/>
+  <path d="M1017 799v5m8-4v5m31-2v4m8-4v4" fill="none" stroke="#c8ae8c" stroke-width="1.2"/>
+  <g id="cat-head">
+    <g id="cat-ear-left"><path d="M983 679q-10-28 0-43 5-7 13-1l27 24Z" fill="#dfbc97"/><path d="m988 644 3 24 20-8Z" fill="#e7b9b0" stroke="none"/></g>
+    <g id="cat-ear-right"><path d="m1057 658 29-24q9-6 13 4 8 22-4 43Z" fill="#dfbc97"/><path d="m1089 643-20 18 20 8Z" fill="#e7b9b0" stroke="none"/></g>
+    <path d="M980 684q9-31 58-31 47 0 61 30 17 28-2 54-18 25-59 25-43 0-60-27-17-26 2-51Z" fill="url(#fur)"/>
+    <path d="m1020 657 5 15m13-17v15m15-13-5 15" stroke="#bf9770" stroke-width="5" opacity=".7"/>
+    <path d="M991 718q13-13 29-5 18 8 37-1 19-7 30 8 2 27-48 29-45-1-48-18Z" fill="#fff0d7" stroke="none"/>
+    <g class="cat-blush" stroke="none" fill="#e6b7aa"><ellipse cx="997" cy="719" rx="13" ry="7"/><ellipse cx="1080" cy="719" rx="13" ry="7"/></g>
+    <g class="face face-content"><g fill="#718774" stroke="#77836a" stroke-width="1.2"><ellipse cx="1008" cy="700" rx="11" ry="13"/><ellipse cx="1067" cy="700" rx="11" ry="13"/></g><g fill="#3f5149" stroke="none"><ellipse cx="1009" cy="701" rx="6" ry="10"/><ellipse cx="1066" cy="701" rx="6" ry="10"/></g><g fill="#fffaf0" stroke="none"><circle cx="1005" cy="695" r="4"/><circle cx="1063" cy="695" r="4"/><circle cx="1012" cy="706" r="1.8"/><circle cx="1070" cy="706" r="1.8"/></g></g>
+    <g class="face face-happy" fill="none" stroke="#6b6b58" stroke-width="3"><path d="M997 703q10-16 21 0m38 0q11-16 22 0"/><path d="M1030 730q8 12 16 0" fill="#dca799" stroke-width="1.4"/></g>
+    <g class="face face-affectionate" stroke="none" fill="#c98785"><path d="M997 693q-8-10-14-3-6 8 14 24 20-16 14-24-6-7-14 3Z" transform="translate(11 0)"/><path d="M997 693q-8-10-14-3-6 8 14 24 20-16 14-24-6-7-14 3Z" transform="translate(70 0)"/></g>
+    <g class="face face-playful"><ellipse cx="1008" cy="700" rx="11" ry="13" fill="#738a72" stroke="none"/><ellipse cx="1009" cy="701" rx="6" ry="10" fill="#45544a" stroke="none"/><circle cx="1005" cy="695" r="4" fill="#fffaf0" stroke="none"/><path d="m1057 695 18 6-18 7" fill="none" stroke="#77725b" stroke-width="2.8"/><path d="M1036 733q8 14 14 1" fill="#e3aba3" stroke="none"/></g>
+    <g class="face face-curious"><g fill="#788e7c" stroke="none"><ellipse cx="1008" cy="701" rx="12" ry="15"/><ellipse cx="1067" cy="699" rx="13" ry="16"/></g><g fill="#43564c" stroke="none"><ellipse cx="1011" cy="701" rx="6" ry="11"/><ellipse cx="1070" cy="699" rx="7" ry="12"/></g><g fill="#fffaf0" stroke="none"><circle cx="1007" cy="694" r="4.5"/><circle cx="1066" cy="692" r="5"/></g><path d="M998 679q10-5 19 0m39-3q10-7 21-1" fill="none" stroke="#b59879" stroke-width="2"/></g>
+    <g class="face face-surprised" stroke="none"><ellipse cx="1008" cy="699" rx="12" ry="16" fill="#fff4df"/><ellipse cx="1067" cy="699" rx="12" ry="16" fill="#fff4df"/><ellipse cx="1008" cy="700" rx="7" ry="12" fill="#536552"/><ellipse cx="1067" cy="700" rx="7" ry="12" fill="#536552"/><circle cx="1005" cy="693" r="3" fill="#fff"/><circle cx="1064" cy="693" r="3" fill="#fff"/><ellipse cx="1038" cy="735" rx="5" ry="7" fill="#b98e7f"/></g>
+    <g class="face face-shy"><path d="M998 704q9 8 19 0m41 0q10 8 20 0" fill="none" stroke="#83715d" stroke-width="2.6"/><g stroke="#ce9b92" stroke-width="1.8"><path d="m989 717-2 5m7-5-2 6m7-5-2 5m75-5-2 5m7-5-2 6m7-5-2 5"/></g></g>
+    <g class="face face-sleepy" fill="none" stroke="#88795f" stroke-width="2.5"><path d="M997 702q10 8 22 0m36 0q11 8 23 0"/><path d="M1000 692h15m44 0h15" opacity=".35" stroke-width="1.5"/></g>
+    <path d="M1032 716q6-4 12 0l-6 5Z" fill="#c7958c" stroke="none"/>
+    <path class="cat-mouth" d="M1038 721v5m0 0q-5 6-11 0m11 0q5 6 11 0" fill="none" stroke="#a18a72" stroke-width="1.5"/>
+    <path d="m992 720-18-1m18 7-20 4m111-10 19-1m-20 7 21 4" fill="none" stroke="#b6a38c" stroke-width="1.2"/>
+    <path d="m981 691 9 3m-9 7 8 2m97-8 9-3m-8 11 8-2" fill="none" stroke="#c49c77" stroke-width="3" opacity=".55"/>
+  </g>
+  <path id="cat-paw" d="M1016 764q-17 2-27 16-12 13-5 22 10 10 24 3 18-9 21-26" fill="#ead0ab"/>
+  <path d="m990 793 2 5m4-9 3 7" fill="none" stroke="#c5a987" stroke-width="1.2"/>
+</g>
+<g id="cat-sleep-symbols" fill="#a5af99" stroke="none" aria-hidden="true"><text x="1087" y="654" font-size="17" font-family="Georgia,serif">z</text><text x="1105" y="637" font-size="23" font-family="Georgia,serif">z</text><text x="1129" y="618" font-size="29" font-family="Georgia,serif">z</text></g>
+<ellipse cx="1043" cy="734" rx="90" ry="91" fill="transparent"/>
+</g>
+<text id="cat-mood-label" x="1047" y="849" text-anchor="middle" fill="#776f5b" font-family="Georgia,serif" font-style="italic" font-size="14" pointer-events="none" aria-hidden="true">quietly content</text>
+<g id="box-front" aria-hidden="true" pointer-events="none" stroke="#b59d7c" stroke-width="1.7" stroke-linejoin="round"><path d="m843 710 64 24v70l-64-26Z" fill="#ddc5a3"/><path d="m907 734 66-12v65l-66 17Z" fill="#cfb58f"/><path d="m908 734 65-12 22 22-64 17Z" fill="#dfc7a2"/><path d="m843 711-24 24 61 25 27-26Z" fill="#ead5b3"/></g>
+<g id="toy-yarn" class="hotspot" role="button" tabindex="0" aria-label="Bounce the ball of yarn" data-toy="yarn">
+<path d="M916 848q-35 16-53 1-19-17-43-4" stroke="#c4a2a0" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g id="yarn-shape" stroke="#b69b99" stroke-width="1.5"><circle cx="932" cy="835" r="29" fill="#d4b5af"/><g fill="none" stroke="#efdad0" stroke-width="1.5"><path d="M910 819q29-2 46 23m-49-14q30-1 46 24m-46-15q27 2 38 24m-22-52q-14 21 6 53m7-54q-14 27 7 51m-27-47q23 11 43 12"/></g><circle cx="952" cy="852" r="6" fill="#d6c69b" stroke="#bdad83"/><path d="M950 854h4" stroke="#a2926d"/></g><circle cx="932" cy="835" r="48" fill="transparent"/>
+</g>
+<g id="toy-feather" class="hotspot" role="button" tabindex="0" aria-label="Flutter the feather wand" data-toy="feather">
+<g id="feather-shape"><path d="m1110 876 116-53" stroke="#b5a88d" stroke-width="3.5" stroke-linecap="round"/><path d="m1227 823 10-11" stroke="#c9bca0" stroke-width="1.5"/><path d="M1236 813q-31-36-9-49 22 8 9 49Z" fill="#b2c4b5" stroke="#96af9e" stroke-width="1.3"/><path d="M1236 813q1-38 21-34 13 18-21 34Z" fill="#d7cbb4" stroke="#c1b69e" stroke-width="1.2"/><path d="m1236 813-8-40m8 40 18-28" stroke="#f1ebd8" stroke-width="1"/></g><ellipse cx="1212" cy="819" rx="58" ry="49" fill="transparent"/>
+</g>
+<g id="toy-mouse" class="hotspot" role="button" tabindex="0" aria-label="Squeak the toy mouse" data-toy="mouse">
+<g id="mouse-shape" stroke="#a0aa99" stroke-width="1.4"><path d="M1114 873q27-15 36-2 10 13 25 2" stroke="#c2afa6" fill="none"/><path d="M1079 875q11-23 31-14 12 4 9 16-23 12-40-2Z" fill="#c3cfbb"/><ellipse cx="1091" cy="862" rx="7" ry="9" fill="#d3dbc9"/><ellipse cx="1091" cy="862" rx="3" ry="4" fill="#dfc8bb" stroke="none"/><circle cx="1085" cy="873" r="1.5" fill="#8a9583" stroke="none"/><circle cx="1078" cy="877" r="2" fill="#c4a498" stroke="none"/></g><ellipse cx="1100" cy="873" rx="44" ry="30" fill="transparent"/>
+</g>
+<!-- An open book, quiet specks of light, and nothing else to do. -->
+<g stroke="#c5baa1" stroke-width="1.3" stroke-linejoin="round"><path d="m697 824 76 14 32-45-68-12Z" fill="#f2e9d6"/><path d="m697 824 37-37 39 51m-39-51 3-6" fill="none"/><path d="m744 793 35 6m-39 0 33 6m-39 0 31 6m-41-14-12 14m17-9-11 12" stroke="#d7cfb9" stroke-width="1"/><path d="m695 827 80 15 32-46" fill="none" stroke="#c9b89b" stroke-width="2"/></g>
+<g fill="#fffcef" opacity=".45" class="dust-motes" pointer-events="none"><circle cx="983" cy="456" r="1.5"/><circle cx="1115" cy="601" r="1.8"/><circle cx="962" cy="623" r="1.3"/><circle cx="1182" cy="425" r="1.3"/></g>
+<g id="particles" aria-hidden="true" pointer-events="none"></g>
+</svg>

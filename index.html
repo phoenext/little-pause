@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#e8d9b9">
+  <meta name="description" content="A little room for a quieter mind. Make yourself at home with a playful cat, cozy sounds, and a moment of focus.">
+  <title>Little Pause — a cozy place to be</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23eee0c4'/%3E%3Cpath d='M15 29 13 12 29 22Q32 20 35 22L51 12 49 30Q57 52 32 54 8 52 15 29' fill='%23bc8050'/%3E%3Cpath d='M23 36h3m12 0h3M29 44q3 4 6 0' stroke='%234f4232' stroke-width='3' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./js/app.js"></script>
+</head>
+<body>
+  <main id="app">
+    <div id="room" class="room" aria-label="An illustrated cozy living room with an interactive tabby cat and five toys" aria-busy="true"></div>
+    <div class="paper-grain" aria-hidden="true"></div>
+    <header class="site-header">
+      <a class="wordmark" href="./" aria-label="Little Pause home"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M6 14 5 4l9 6h4l9-6-1 10q7 15-10 15T6 14Z"/><path d="m10 18 2 1m8 0 2-1m-8 6q2 2 4 0"/></svg><span>little pause<span class="wordmark-dot">.</span></span></a>
+      <div class="header-right"><span class="local-label"><i></i> nowhere to rush</span><button id="help-toggle" class="icon-button" aria-label="About this little room" aria-expanded="false">?</button></div>
+    </header>
+    <section class="intro" aria-label="Welcome">
+      <span class="eyebrow">YOUR LITTLE CORNER OF CALM</span>
+      <h1>Stay a little.<br><em>Breathe a little.</em></h1>
+      <p>Some soft sounds. A curious cat.<br>Nothing you need to be, but here.</p>
+      <div class="intro-divider"></div>
+      <span class="small-note">a slower kind of everyday</span>
+    </section>
+    <div class="scene-caption" aria-hidden="true"><span class="caption-line"></span> a room of your own <span class="caption-line"></span></div>
+    <div class="cat-hint" id="cat-hint"><span>psst… the cat likes company</span><svg viewBox="0 0 54 35" aria-hidden="true"><path d="M3 3q32-6 35 24m-9-5 10 7 6-10"/></svg></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <aside id="help" class="help-card" hidden>
+      <span class="eyebrow">MAKE YOURSELF AT HOME</span>
+      <h2>A small pause, just for you.</h2>
+      <p>Tap the cat to discover eight gentle moods, or play with a toy. After 45 quiet seconds the cat gets drowsy, then falls asleep at 75 seconds. A tap wakes this little friend.</p>
+      <p>Open <strong>Soundscape</strong> for nine layers, individual sliders, and overall volume—or settle into a little focus session.</p>
+      <p>Real, openly licensed recordings bring the room to life. They play locally; we never record you. No account, no hurry.</p>
+      <p class="small-note">Original SVG illustration · <a href="./audio-credits.html" target="_blank" rel="noopener">Listen to samples &amp; audio credits</a></p>
+      <button id="help-close" class="text-button">Lovely, thank you <span aria-hidden="true">↗</span></button>
+    </aside>
+    <footer class="scene-footer"><span>MADE FOR DOING A LITTLE LESS</span><span class="footer-season">a quiet afternoon &nbsp; ✧</span></footer>
+    <nav class="floating-dock" aria-label="Room controls">
+      <button id="mixer-toggle" class="dock-sound" aria-controls="mixer" aria-expanded="false" aria-haspopup="dialog"><span class="sound-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span>Soundscape<small id="sound-status">Find your quiet</small></span><span class="dock-chevron" aria-hidden="true">⌃</span></button>
+      <span class="dock-separator"></span>
+      <button id="focus-toggle" class="dock-focus" aria-controls="focus-panel" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6m-3 0v3"/></svg><span id="dock-time">25:00</span></button>
+      <button id="master-mute" class="icon-button dock-mute" aria-label="Mute all sound" aria-pressed="false"><svg id="speaker-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4Zm4 3q5 4 0 8m3-11q8 7 0 14"/></svg></button>
+    </nav>
+    <section id="focus-panel" class="focus-panel" aria-label="Focus timer" hidden>
+      <div class="panel-heading"><span class="eyebrow">ONE THING AT A TIME</span><button id="focus-close" class="icon-button" aria-label="Close focus timer">×</button></div>
+      <h2>A little room to focus.</h2>
+      <div id="timer-display" class="timer-display" role="timer" aria-label="25 minutes remaining">25:00</div>
+      <label class="duration-label">Your pace <select id="focus-duration" aria-label="Focus duration"><option value="15">15 minutes</option><option value="25" selected>25 minutes</option><option value="45">45 minutes</option><option value="60">60 minutes</option></select></label>
+      <div class="timer-actions"><button id="timer-start" class="primary-button">Begin a little focus <span aria-hidden="true">↗</span></button><button id="timer-reset" class="icon-button" aria-label="Reset focus timer">↺</button></div>
+      <p class="small-note">No pressure. Just a little presence.</p>
+    </section>
+    <div id="drawer-backdrop" class="drawer-backdrop" hidden></div>
+    <section id="mixer" class="mixer" role="dialog" aria-modal="true" aria-labelledby="mixer-title" hidden>
+      <div class="drawer-handle" aria-hidden="true"></div>
+      <div class="mixer-heading"><div><span class="eyebrow">A SOUNDTRACK FOR YOUR SLOWDOWN</span><h2 id="mixer-title">Make a little atmosphere<span>.</span></h2></div><button id="mixer-close" class="icon-button close-button" aria-label="Close sound mixer">×</button></div>
+      <div class="preset-row" role="group" aria-label="Soundscape presets"><span>A little inspiration</span><button data-preset="rainy">☂ Rainy afternoon</button><button data-preset="study">♫ Soft focus</button><button data-preset="coast">≈ By the sea</button></div>
+      <p class="recording-note">Real recordings, a little closer to life. <a href="./audio-credits.html" target="_blank" rel="noopener">Preview sounds &amp; credits ↗</a></p>
+      <div class="master-volume-row"><label for="master-volume">Overall volume</label><input id="master-volume" type="range" min="0" max="100" value="80" aria-describedby="master-level"><output id="master-level" for="master-volume">80%</output><span class="master-quality">SOURCE-RATE AUDIO · STEREO WHERE AVAILABLE</span></div>
+      <div id="channels" class="channels"></div>
+      <div class="mixer-footer"><span id="mix-description">Layer a few sounds. Leave the world outside.</span><button id="reset-mix" class="text-button">Clear mix <span aria-hidden="true">↺</span></button></div>
+      <p id="audio-error" class="audio-error" role="alert" hidden></p>
+    </section>
+    <noscript><div class="noscript">This little room needs JavaScript for its illustration, sounds, and playful cat.</div></noscript>
+  </main>
+</body>
+</html>

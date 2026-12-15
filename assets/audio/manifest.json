@@ -1,0 +1,502 @@
+{
+  "version": 2,
+  "prepared": "2026-12-15",
+  "assets": [
+    {
+      "id": "rain",
+      "file": "assets/audio/rain.flac",
+      "title": "Medium Light Rain",
+      "creator": "Baconation",
+      "source": "https://freesound.org/people/Baconation/sounds/592482/",
+      "download": "https://raw.githubusercontent.com/coldino/AmbienZZZzz/7dfdbd9b7cab71c355f069f47cba3d85ad8ee2f0/static/sounds/rain.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": true,
+      "edits": "AmbienZZZzz: level adjustment and loop editing. Source 44100Hz, 2 channel(s), mp3; preserved stereo at 44100Hz lossless FLAC / PCM16 (no upsampling); 0.6s tail/head loop crossfade; start 0s; gain 12.2134; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 289.776327s.",
+      "sourceAudio": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "codec": "mp3"
+      },
+      "sha256": "272c596803cd608de4e1d2254c22cbe9cdd65b5e75e807c4d6d5fd185aa00507",
+      "pcmSha256": "109c2054f59128182ceb60914320af6852f683fba1f1e90d4c91fe16ae9e2ad5",
+      "bytes": 5132342,
+      "measurements": {
+        "duration": 44.4,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.06624178249270084,
+        "silenceFraction": 0.0014859247002104144,
+        "loopBoundaryDelta": 0.121246337890625,
+        "maxAdjacentDelta": 0.728363037109375,
+        "stereoDifferenceRms": 0.02591680889957006
+      }
+    },
+    {
+      "id": "thunder",
+      "file": "assets/audio/thunder.flac",
+      "title": "Thunderstorm 3",
+      "creator": "Sandermotions",
+      "source": "https://freesound.org/people/Sandermotions/sounds/278865/",
+      "download": "https://raw.githubusercontent.com/coldino/AmbienZZZzz/7dfdbd9b7cab71c355f069f47cba3d85ad8ee2f0/static/sounds/thunder.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": false,
+      "edits": "AmbienZZZzz: level adjustment and loop editing. Source 48000Hz, 2 channel(s), mp3; preserved stereo at 48000Hz lossless FLAC / PCM16 (no upsampling); 10ms one-shot edge fades; start 19.25s; gain 0.7490; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 327.048000s.",
+      "sourceAudio": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "codec": "mp3"
+      },
+      "sha256": "c03bf242715d87a3e8fb5ef9ec987b7c51afab80cba7e4141683a21f7afca2cc",
+      "pcmSha256": "12430f915d96dc47363632e81783519ea7e4aff580ae75421263644acae1377f",
+      "bytes": 426373,
+      "measurements": {
+        "duration": 8,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.05882619288047864,
+        "silenceFraction": 0.005321614583333334,
+        "loopBoundaryDelta": 0,
+        "maxAdjacentDelta": 0.04034423828125,
+        "stereoDifferenceRms": 0.02756911658086158
+      }
+    },
+    {
+      "id": "storm",
+      "file": "assets/audio/storm.flac",
+      "title": "Heavy Rain",
+      "creator": "D W",
+      "source": "https://freesound.org/people/D%20W/sounds/136971/",
+      "download": "https://raw.githubusercontent.com/Muges/ambientsounds/7ef9aefeeed93c37bca3cdb246a982dd1afce2f0/heavy-rain.ogg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "loop": true,
+      "edits": "AmbientSounds loop adaptation. Source 48000Hz, 2 channel(s), vorbis; preserved stereo at 48000Hz lossless FLAC / PCM16 (no upsampling); 0.6s tail/head loop crossfade; start 0s; gain 5.2690; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 50.000000s.",
+      "sourceAudio": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "codec": "vorbis"
+      },
+      "sha256": "8ecc3b29dd411332d9699e7c50aa01158a133113465795a2794d664d41671ddb",
+      "pcmSha256": "b7d5ced48100547b53ffdfb5a62309edf176421a95bb24a82d273423d567b9ae",
+      "bytes": 6239450,
+      "measurements": {
+        "duration": 44.4,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.07479368485856656,
+        "silenceFraction": 0.0012816722972972972,
+        "loopBoundaryDelta": 0.092254638671875,
+        "maxAdjacentDelta": 0.784271240234375,
+        "stereoDifferenceRms": 0.0687492553409486
+      }
+    },
+    {
+      "id": "fire",
+      "file": "assets/audio/fire.flac",
+      "title": "Fire in the fireplace",
+      "creator": "petruchio_ru",
+      "source": "https://freesound.org/people/petruchio_ru/sounds/256464/",
+      "download": "https://raw.githubusercontent.com/coldino/AmbienZZZzz/7dfdbd9b7cab71c355f069f47cba3d85ad8ee2f0/static/sounds/fire.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": true,
+      "edits": "AmbienZZZzz: level adjustment and loop editing. Source 44100Hz, 2 channel(s), mp3; preserved stereo at 44100Hz lossless FLAC / PCM16 (no upsampling); 0.6s tail/head loop crossfade; start 0s; gain 19.5906; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 90.880000s.",
+      "sourceAudio": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "codec": "mp3"
+      },
+      "sha256": "7c83cd3d9caeba38b1385108e6d46d5ae7d24870c093f8d97e1fc853eb4b776b",
+      "pcmSha256": "eb04f1a5b26df9cb48eb3b5536bfefa9b9e6d8cee681114c6a3f3d1cfc6d9a24",
+      "bytes": 4729006,
+      "measurements": {
+        "duration": 44.4,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.06357624498254202,
+        "silenceFraction": 0.0015377622520479663,
+        "loopBoundaryDelta": 0.01300048828125,
+        "maxAdjacentDelta": 0.778289794921875,
+        "stereoDifferenceRms": 0.050842587384585414
+      }
+    },
+    {
+      "id": "lofi",
+      "file": "assets/audio/lofi.flac",
+      "title": "First Snow",
+      "creator": "Holizna",
+      "source": "https://opengameart.org/content/lo-fi-and-chill-collection",
+      "download": "https://opengameart.org/sites/default/files/01_holiznacc0_-_first_snow.mp3.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": true,
+      "edits": "Source 48000Hz, 2 channel(s), mp3; preserved stereo at 48000Hz lossless FLAC / PCM16 (no upsampling); 0.8s tail/head loop crossfade; start 0s; gain 0.6200; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 174.120000s.",
+      "sourceAudio": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "codec": "mp3"
+      },
+      "sha256": "6ab228da37527c3e9066312296a11ff94ac13d36f9592a1d0562954c69118f9e",
+      "pcmSha256": "8da1c68f6d7fc8f8e05ef140deb4dff7dfd2b83c5b05ef13b007bba2d597eb45",
+      "bytes": 8890841,
+      "measurements": {
+        "duration": 171.71116666666666,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.08687470785972785,
+        "silenceFraction": 0.004445146258202971,
+        "loopBoundaryDelta": 0.006805419921875,
+        "maxAdjacentDelta": 0.1326904296875,
+        "stereoDifferenceRms": 0.05702034494802838
+      }
+    },
+    {
+      "id": "cafe",
+      "file": "assets/audio/cafe.flac",
+      "title": "Restaurant Ambiance",
+      "creator": "stephan",
+      "source": "https://soundbible.com/1664-Restaurant-Ambiance.html",
+      "download": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/coffee-shop.ogg",
+      "license": "Public Domain",
+      "licenseUrl": "https://soundbible.com/1664-Restaurant-Ambiance.html",
+      "loop": true,
+      "edits": "Distributed by Blanket. Source 44100Hz, 2 channel(s), vorbis; preserved stereo at 44100Hz lossless FLAC / PCM16 (no upsampling); 0.6s tail/head loop crossfade; start 0s; gain 1.6862; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 16.662698s.",
+      "sourceAudio": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "codec": "vorbis"
+      },
+      "sha256": "1efbc1c1b5a515a07ae3b2030b432fb056f7bc362f62abe017e50f909b6bb0ea",
+      "pcmSha256": "7224fe4d1408b9c721231bbf891b633e868a91027cd457e1bfc868bd00d9e808",
+      "bytes": 1399258,
+      "measurements": {
+        "duration": 16.062698412698413,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.0977700673710553,
+        "silenceFraction": 0.0009423108143400648,
+        "loopBoundaryDelta": 0.003997802734375,
+        "maxAdjacentDelta": 0.191864013671875,
+        "stereoDifferenceRms": 0.07338159239727306
+      }
+    },
+    {
+      "id": "waves",
+      "file": "assets/audio/waves.flac",
+      "title": "Waves",
+      "creator": "Luftrum",
+      "source": "https://freesound.org/people/Luftrum/sounds/48412/",
+      "download": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/waves.ogg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "loop": true,
+      "edits": "Blanket / Porrumentzio: excerpt, level adjustment and limiting. Source 44100Hz, 2 channel(s), vorbis; preserved stereo at 44100Hz lossless FLAC / PCM16 (no upsampling); 0.6s tail/head loop crossfade; start 0s; gain 3.5669; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 118.034263s.",
+      "sourceAudio": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "codec": "vorbis"
+      },
+      "sha256": "8928fd5ec1b5378c9f3097f79c4d6c593c45c3b30ae69e6c50e316d1b8e48c05",
+      "pcmSha256": "7d8b338ae62d08248965627b58cc69480f64e179c01a5194b502a60faab9a425",
+      "bytes": 5578362,
+      "measurements": {
+        "duration": 44.4,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.07413053928915321,
+        "silenceFraction": 0.0016266266266266266,
+        "loopBoundaryDelta": 0.00274658203125,
+        "maxAdjacentDelta": 0.500823974609375,
+        "stereoDifferenceRms": 0.0651823361396952
+      }
+    },
+    {
+      "id": "waterfall",
+      "file": "assets/audio/waterfall.flac",
+      "title": "Waterfall",
+      "creator": "straget",
+      "source": "https://freesound.org/people/straget/sounds/489073/",
+      "download": "https://raw.githubusercontent.com/ciganandrea/Noisekun/7fb923b3094dd350e9492a12fa916edb26dacdbe/public/sounds/waterfall.ogg",
+      "license": "CC-BY-4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "loop": true,
+      "edits": "Noisekun adaptation by Mateus Felipe. Source 48000Hz, 2 channel(s), vorbis; preserved stereo at 48000Hz lossless FLAC / PCM16 (no upsampling); 0.6s tail/head loop crossfade; start 0s; gain 1.9918; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 121.988583s.",
+      "sourceAudio": {
+        "sampleRate": 48000,
+        "channels": 2,
+        "codec": "vorbis"
+      },
+      "sha256": "37069b3986acf7f4d50c4f836137ea1e1fd321e5731533817942541f8024a0f1",
+      "pcmSha256": "de06d093926b1105e544cc3c3c39b10cafd69862b2f8b7f8d5c06f5569d71f71",
+      "bytes": 5867376,
+      "measurements": {
+        "duration": 44.4,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.09975991113790618,
+        "silenceFraction": 0.0008556212462462463,
+        "loopBoundaryDelta": 0.012664794921875,
+        "maxAdjacentDelta": 0.120208740234375,
+        "stereoDifferenceRms": 0.06719290071882446
+      }
+    },
+    {
+      "id": "train",
+      "file": "assets/audio/train.flac",
+      "title": "Trains of the Yamanote Line",
+      "creator": "SDLx",
+      "source": "https://freesound.org/people/SDLx/sounds/259988/",
+      "download": "https://raw.githubusercontent.com/rafaelmardojai/blanket/0555c2f8df2c3e250279703e79cecf9c349fd7db/data/resources/sounds/train.ogg",
+      "license": "CC-BY-3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+      "loop": true,
+      "edits": "Distributed by Blanket (current SDLx recording). Source 24000Hz, 2 channel(s), vorbis; preserved stereo at 24000Hz lossless FLAC / PCM16 (no upsampling); 0.6s tail/head loop crossfade; start 0s; gain 7.3291; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 7.239750s.",
+      "sourceAudio": {
+        "sampleRate": 24000,
+        "channels": 2,
+        "codec": "vorbis"
+      },
+      "sha256": "c8dcc4847a7f2bae1bd28fa3cd7e4cda7f85f97b0cbe02bb7cdbfb35d53cf06a",
+      "pcmSha256": "c00ebd8131a83396790f57934e5325e212a569de47b4f3acbdbfa6e943137b42",
+      "bytes": 388357,
+      "measurements": {
+        "duration": 6.63975,
+        "sampleRate": 24000,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.07528166064180253,
+        "silenceFraction": 0.001571971836289017,
+        "loopBoundaryDelta": 0.00775146484375,
+        "maxAdjacentDelta": 0.08441162109375,
+        "stereoDifferenceRms": 0.05741125811332523
+      }
+    },
+    {
+      "id": "purr",
+      "file": "assets/audio/purr.flac",
+      "title": "Cat is purring",
+      "creator": "tosha73",
+      "source": "https://freesound.org/people/tosha73/sounds/512223/",
+      "download": "https://raw.githubusercontent.com/coldino/AmbienZZZzz/7dfdbd9b7cab71c355f069f47cba3d85ad8ee2f0/static/sounds/purring.mp3",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": false,
+      "edits": "AmbienZZZzz loop adaptation; short excerpt for petting. Source 48000Hz, 1 channel(s), mp3; preserved mono at 48000Hz lossless FLAC / PCM16 (no upsampling); 10ms one-shot edge fades; start 0s; gain 4.5327; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 41.496000s.",
+      "sourceAudio": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "codec": "mp3"
+      },
+      "sha256": "362d4640b4be45500eb0c9a41969108a58f6e6ee0c6696ddd76357d78bfda066",
+      "pcmSha256": "889a2b7f3fc86bc4e57d7f3f1738d72acb64cca05344a6e90333a8494be3a2d3",
+      "bytes": 98316,
+      "measurements": {
+        "duration": 2.15925,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peak": 0.41998291015625,
+        "rms": 0.09627646477114586,
+        "silenceFraction": 0.006831075604955424,
+        "loopBoundaryDelta": 0,
+        "maxAdjacentDelta": 0.128326416015625,
+        "stereoDifferenceRms": 0
+      }
+    },
+    {
+      "id": "meow",
+      "file": "assets/audio/meow.flac",
+      "title": "Cat Meows - Food Time 1",
+      "creator": "Ben Burnes",
+      "source": "https://abstractionmusic.com/",
+      "download": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/813cc8a0956de622a273504a2d173e1462894e3b/sounds/lavender-cc0-sounds/Micro%20Pack%20-%20Cat%20Meows/Cat%20Meows%20-%20Food%20Time%201.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": false,
+      "edits": "Source 44100Hz, 2 channel(s), pcm_s16le; preserved stereo at 44100Hz lossless FLAC / PCM16 (no upsampling); 10ms one-shot edge fades; start 0s; gain 14.1088; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 1.670907s.",
+      "sourceAudio": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "codec": "pcm_s16le"
+      },
+      "sha256": "520cb39ef52e3e61a5d90f765b5c15f1b9196e74cb47f97e1865d9b53c4669d1",
+      "pcmSha256": "4b453860d6719b956b5ec8357648a25515bb06ba4dcfffd20cf30d980a24499c",
+      "bytes": 229114,
+      "measurements": {
+        "duration": 1.665374149659864,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.10482471552170997,
+        "silenceFraction": 0.0038465204308102885,
+        "loopBoundaryDelta": 0,
+        "maxAdjacentDelta": 0.27508544921875,
+        "stereoDifferenceRms": 0.10208838874619035
+      }
+    },
+    {
+      "id": "yarn",
+      "file": "assets/audio/yarn.flac",
+      "title": "Props shop bell",
+      "creator": "Wyzowl / sfx-kit",
+      "source": "https://github.com/wyzowl/sfx-kit",
+      "download": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/813cc8a0956de622a273504a2d173e1462894e3b/sounds/sfx-kit/everyday-props/props-shop-bell.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": false,
+      "edits": "Bell adapted as a yarn-toy jingle. Source 48000Hz, 1 channel(s), pcm_s24le; preserved mono at 48000Hz lossless FLAC / PCM16 (no upsampling); 10ms one-shot edge fades; start 0s; gain 7.2591; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 1.414500s.",
+      "sourceAudio": {
+        "sampleRate": 48000,
+        "channels": 1,
+        "codec": "pcm_s24le"
+      },
+      "sha256": "a93ba5cef532540514fc1ca0b15e95b2a64f4cc94efe222d11ddabc39537a60d",
+      "pcmSha256": "7663bfd128202bf39d0280339201f1551c1874cd518106b74d42b635ebfbf61a",
+      "bytes": 47832,
+      "measurements": {
+        "duration": 1.4054375,
+        "sampleRate": 48000,
+        "channels": 1,
+        "peak": 0.41998291015625,
+        "rms": 0.12401903550511506,
+        "silenceFraction": 0.007708157305702554,
+        "loopBoundaryDelta": 0,
+        "maxAdjacentDelta": 0.145355224609375,
+        "stereoDifferenceRms": 0
+      }
+    },
+    {
+      "id": "box",
+      "file": "assets/audio/box.flac",
+      "title": "Shoofing Papers 1",
+      "creator": "Ben Burnes",
+      "source": "https://abstractionmusic.com/",
+      "download": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/813cc8a0956de622a273504a2d173e1462894e3b/sounds/lavender-cc0-sounds/BB_Retail%20Therapy%20Sample%20Pack/Shoofing%20Papers%201.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": false,
+      "edits": "Paper handling adapted as cardboard foley. Source 44100Hz, 2 channel(s), pcm_s16le; preserved stereo at 44100Hz lossless FLAC / PCM16 (no upsampling); 10ms one-shot edge fades; start 0s; gain 7.0827; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 0.979773s.",
+      "sourceAudio": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "codec": "pcm_s16le"
+      },
+      "sha256": "560769e99665801912d15702aa161228a78a72bf0a3a854422f5aff32454d6b4",
+      "pcmSha256": "68efbe59e819d61bf73051fca98da479d3b17b89623c513c994c34a76d8354fb",
+      "bytes": 121929,
+      "measurements": {
+        "duration": 0.9797732426303855,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.09490810775371257,
+        "silenceFraction": 0.0017357896685798926,
+        "loopBoundaryDelta": 0,
+        "maxAdjacentDelta": 0.4713134765625,
+        "stereoDifferenceRms": 0.1273642517376152
+      }
+    },
+    {
+      "id": "bag",
+      "file": "assets/audio/bag.flac",
+      "title": "Paper crumple",
+      "creator": "Soundza / soundkit contributors",
+      "source": "https://github.com/soundza/soundkit",
+      "download": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/813cc8a0956de622a273504a2d173e1462894e3b/sounds/soundkit/sfx/paper-crumple.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": false,
+      "edits": "Source 96000Hz, 2 channel(s), pcm_s24le; preserved stereo at 48000Hz lossless FLAC / PCM16 (no upsampling); 10ms one-shot edge fades; start 0s; gain 5.0483; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 1.230844s.",
+      "sourceAudio": {
+        "sampleRate": 96000,
+        "channels": 2,
+        "codec": "pcm_s24le"
+      },
+      "sha256": "9f1479acbb53dc80cefc9089a2024cdcfde0436d14faa72202903310790a09a5",
+      "pcmSha256": "14b465c3bbb458e8cf45002d6d0beade4b93ce859a1bd8f81e5a0d35b4a84272",
+      "bytes": 160948,
+      "measurements": {
+        "duration": 1.2308541666666666,
+        "sampleRate": 48000,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.051858875008737676,
+        "silenceFraction": 0.00447690458861563,
+        "loopBoundaryDelta": 0,
+        "maxAdjacentDelta": 0.519073486328125,
+        "stereoDifferenceRms": 0.029662467165147165
+      }
+    },
+    {
+      "id": "feather",
+      "file": "assets/audio/feather.flac",
+      "title": "Course Fabric 2",
+      "creator": "Ben Burnes",
+      "source": "https://abstractionmusic.com/",
+      "download": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/813cc8a0956de622a273504a2d173e1462894e3b/sounds/lavender-cc0-sounds/BB_Retail%20Therapy%20Sample%20Pack/Course%20Fabric%202.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": false,
+      "edits": "Fabric swish adapted as feather flutter; not a literal feather recording. Source 44100Hz, 2 channel(s), pcm_s16le; preserved stereo at 44100Hz lossless FLAC / PCM16 (no upsampling); 10ms one-shot edge fades; start 0s; gain 2.3965; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 0.975918s.",
+      "sourceAudio": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "codec": "pcm_s16le"
+      },
+      "sha256": "6c926f3758ffc7f8f0013a8d216b7ca95c23577275c6546efa59920b16f34a0c",
+      "pcmSha256": "5168600c5f180781ba7ba1061dcb4fa456169d5e4a3fb54a313b28aed53ceb1a",
+      "bytes": 107449,
+      "measurements": {
+        "duration": 0.9759183673469388,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.11311132802123093,
+        "silenceFraction": 0.001672940192388122,
+        "loopBoundaryDelta": 0,
+        "maxAdjacentDelta": 0.089080810546875,
+        "stereoDifferenceRms": 0.12944067103763693
+      }
+    },
+    {
+      "id": "mouse",
+      "file": "assets/audio/mouse.flac",
+      "title": "Quick Low Squeak",
+      "creator": "Ben Burnes",
+      "source": "https://abstractionmusic.com/",
+      "download": "https://raw.githubusercontent.com/Robj1925/free-sfx-library/813cc8a0956de622a273504a2d173e1462894e3b/sounds/lavender-cc0-sounds/bb%20-%20Slide%20Whistle%20(Aug%202021)/Quick%20Low%20Squeak.wav",
+      "license": "CC0-1.0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "loop": false,
+      "edits": "Recorded slide whistle adapted as a toy-mouse squeak. Source 44100Hz, 2 channel(s), pcm_s16le; preserved stereo at 44100Hz lossless FLAC / PCM16 (no upsampling); 10ms one-shot edge fades; start 0s; gain 2.1415; stereo-linked 3ms look-ahead transient peak control, 60ms release, 0.42 sample ceiling with resampling headroom. Source duration 1.071701s.",
+      "sourceAudio": {
+        "sampleRate": 44100,
+        "channels": 2,
+        "codec": "pcm_s16le"
+      },
+      "sha256": "fe4160e3bed7f6b06bd7478fcc7fdbae37fee5e8a81dd9f0b1ff32572ce452f0",
+      "pcmSha256": "3a431fab639c6397f1b069598b89d29b15f4a10beaa78be5b5971fa2725fad59",
+      "bytes": 93943,
+      "measurements": {
+        "duration": 1.0717006802721087,
+        "sampleRate": 44100,
+        "channels": 2,
+        "peak": 0.41998291015625,
+        "rms": 0.11702115302945178,
+        "silenceFraction": 0.0020629681350768057,
+        "loopBoundaryDelta": 0,
+        "maxAdjacentDelta": 0.2342529296875,
+        "stereoDifferenceRms": 0.1066416669133423
+      }
+    }
+  ]
+}
